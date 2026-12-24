@@ -30,12 +30,12 @@ jobs:
           cache: pip
           cache-dependency-path: requirements-monitor.txt
 
-      - name: Install monitoring dependencies
+            - name: Install monitoring dependencies
         run: |
           python -m pip install --upgrade pip
           pip install -r requirements-monitor.txt
 
-          - name: Run Evidently monitoring
+      - name: Run Evidently monitoring
         env:
           TICKETROUTER_API_URL: https://ticketrouter-api-pyv3.onrender.com/api/tickets
         run: |
