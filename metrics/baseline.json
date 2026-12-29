@@ -1,5 +1,9 @@
 {
   "accuracy": 0.5586093493070238,
   "macro_f1": 0.49571954685422126,
+<<<<<<< Updated upstream
   "train_seconds": 28.606376886367798
+=======
+  "train_seconds": 27.416554927825928
+>>>>>>> Stashed changes
 }
