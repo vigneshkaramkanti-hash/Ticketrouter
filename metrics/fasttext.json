@@ -9,10 +9,14 @@
   "macro_f1": 0.5331219109404189,
   "train_loss": 0.45629467677089786,
 <<<<<<< Updated upstream
+<<<<<<< Updated upstream
   "train_seconds": 156.09489583969116,
 >>>>>>> Stashed changes
 =======
   "train_seconds": 152.52889156341553,
+>>>>>>> Stashed changes
+=======
+  "train_seconds": 216.92492580413818,
 >>>>>>> Stashed changes
   "class_weighting": false,
   "best_epoch": 10,
